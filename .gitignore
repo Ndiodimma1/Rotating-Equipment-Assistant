@@ -1,0 +1,10 @@
+.env
+data/
+embeddings/
+venv/
+__pycache__/
+*.pyc
+screenshots/
+Screenshots/
+chat_logs/
+.gitignore.txt
